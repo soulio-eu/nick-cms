@@ -15,6 +15,8 @@ export {
   DocumentValidationError,
   InvalidCursorError,
 } from './errors.js';
+export { createNick } from './nick.js';
+export type { Nick, NickOptions, StoreSource } from './nick.js';
 export type {
   DocumentPosition,
   DocumentRecords,
