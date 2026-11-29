@@ -11,8 +11,8 @@ The `Store` port must allow backends beyond D1 ([scope](../../README.md#scope-of
 - Layers, from the consumer inward: consumer code; `svelte`, `kit` and `admin`; `core`.
 - `core` owns the domain, typed collections, repository ports and the `Store` port, which yields every repository. Adapters implement `Store`.
 - Dependencies point inward at `core`. Nothing in `core` or `svelte` imports an adapter or a SvelteKit server API.
-- Only `kit` and `admin` touch `RequestEvent`. They get the store from a consumer-supplied `store(event)` factory, so they stay adapter-agnostic.
-- The consumer chooses the adapter in `hooks.server.ts`.
+- Only `kit` and `admin` touch `RequestEvent`. They reach the store through the `nick` the consumer passes them, so they stay adapter-agnostic.
+- The consumer chooses the adapter where it calls `createNick`.
 
 ## Consequences
 
