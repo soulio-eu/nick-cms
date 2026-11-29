@@ -8,9 +8,17 @@ export const testimonials = defineCollection({
   schema: z.object({ author: z.string(), quote: z.string(), rating: z.number().int() }),
 });
 
-const repo = locals.nick.collection(testimonials); // DocumentRepository<typeof testimonials.schema>
+const repo = nick.collection(testimonials); // DocumentRepository<typeof testimonials.schema>
 await repo.create({ author: 'Jana', quote: '…', rating: 5 });
 ```
+
+## Server root
+
+`createNick({ store, collections })` ([ADR 0004](adr/0004-two-composition-roots.md)):
+
+- A `store` function must return the same backing store each time.
+- `nick.collection(c)` throws `TypeError` for a collection not in `collections`. `createNick` throws `TypeError` when two collections share a type.
+- A repository may be created per call site or once at module scope.
 
 ## Repository contract
 
