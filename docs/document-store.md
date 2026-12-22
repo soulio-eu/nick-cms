@@ -42,7 +42,7 @@ await repo.create({ author: 'Jana', quote: '…', rating: 5 });
 Schemas, validation and versioning are decided in [ADR 0007](adr/0007-zod-schemas-validated-on-write-and-read.md).
 
 - The schema's output is what gets stored, so it must be a JSON value the schema accepts again as input. A `z.date()` field, for example, fails on read.
-- Admin forms are generated through `z.toJSONSchema`. UI hints (label, widget, order) go in `.meta()`.
+- Admin forms are generated through `z.toJSONSchema`. UI hints go in `.meta()`; see [Admin UI](admin-ui.md#forms).
 - Optional collection fields: `version` (default 1), `migrate(old, fromVersion)`, required above version 1. The stored field is `schemaVersion`.
 - A document stored at an older version is migrated on read and never written back. A throwing `migrate` raises `DocumentMigrationError` with the id and the original error as `cause`. A newer stored version throws `DocumentSchemaVersionError` on read and on update.
 

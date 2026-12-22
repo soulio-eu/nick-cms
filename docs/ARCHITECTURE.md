@@ -4,13 +4,13 @@
 
 Example packages; the repository layout is authoritative. Why each layer is a package is in [ADR 0002](adr/0002-one-package-per-layer.md).
 
-| Package            | Layer                                    | Peer dependencies      | Dependencies |
-| ------------------ | ---------------------------------------- | ---------------------- | ------------ |
-| `@nick-cms/core`   | Domain, ports, collections, `createNick` | Zod, Vitest (optional) | —            |
-| `@nick-cms/svelte` | Contexts, `NickApp`, `Seo`               | core, Svelte           | —            |
-| `@nick-cms/kit`    | SEO handlers, `nick` CLI                 | core, SvelteKit        | svelte       |
-| `@nick-cms/d1`     | D1 store, migrations                     | core                   | —            |
-| `@nick-cms/admin`  | Admin components and handlers            | core, SvelteKit        | svelte       |
+| Package            | Layer                                    | Peer dependencies            | Dependencies |
+| ------------------ | ---------------------------------------- | ---------------------------- | ------------ |
+| `@nick-cms/core`   | Domain, ports, collections, `createNick` | Zod, Vitest (optional)       | —            |
+| `@nick-cms/svelte` | Contexts, `NickApp`, `Seo`               | core, Svelte                 | —            |
+| `@nick-cms/kit`    | SEO handlers, `nick` CLI                 | core, SvelteKit              | svelte       |
+| `@nick-cms/d1`     | D1 store, migrations                     | core                         | —            |
+| `@nick-cms/admin`  | Admin components and handlers            | core, Svelte, SvelteKit, Zod | —            |
 
 Versioning and publishing are in [Releasing](releasing.md).
 

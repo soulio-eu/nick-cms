@@ -12,7 +12,7 @@ These documents describe the design of Nick v1. The scope of v1 is in the [READM
 | [Document store](document-store.md)                       | Typed collections, `createNick`, `DocumentRepository`, schemas |
 | [Storage](storage.md)                                     | Tables, migrations, adapters                                   |
 | [SvelteKit integration and SEO](sveltekit-integration.md) | `loadApp`, `<Seo>`, sitemap, robots, RSS                       |
-| [Admin UI](admin-ui.md)                                   | Mounting                                                       |
+| [Admin UI](admin-ui.md)                                   | Mounting, styling, generated forms                             |
 | [Releasing](releasing.md)                                 | Cutting and publishing a release                               |
 
 Architecture decision records are indexed in [ARCHITECTURE.md](ARCHITECTURE.md#architecture-decision-records).
