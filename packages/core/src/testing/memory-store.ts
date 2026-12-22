@@ -1,5 +1,5 @@
-import { DocumentKeyConflictError } from './errors.js';
-import type { Store, StoredDocument } from './store.js';
+import { DocumentKeyConflictError } from '../errors.js';
+import type { Store, StoredDocument } from '../store.js';
 
 /** Copies through JSON, as a real backend would, so non-JSON data does not survive. */
 function copy(document: StoredDocument): StoredDocument {
@@ -29,6 +29,7 @@ function byPosition(a: StoredDocument, b: StoredDocument): number {
   return a.createdAt.getTime() - b.createdAt.getTime() || compareUtf8(a.id, b.id);
 }
 
+/** An in-memory `Store` for tests. Data round-trips through JSON, as in a real backend. */
 export function createMemoryStore(): Store {
   const rows = new Map<string, StoredDocument>();
   const find = (type: string, id: string) => {

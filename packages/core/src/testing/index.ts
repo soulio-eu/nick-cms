@@ -3,6 +3,8 @@ import { describe, expect, test } from 'vitest';
 import { DocumentKeyConflictError } from '../errors.js';
 import type { Store, StoredDocument } from '../store.js';
 
+export { createMemoryStore } from './memory-store.js';
+
 let typeCounter = 0;
 
 function uniqueType(): string {

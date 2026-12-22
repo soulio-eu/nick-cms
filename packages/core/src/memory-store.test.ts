@@ -1,4 +1,3 @@
-import { describeStoreContract } from './testing/index.js';
-import { createMemoryStore } from './memory-store.test-support.js';
+import { createMemoryStore, describeStoreContract } from './testing/index.js';
 
 describeStoreContract('memory store', createMemoryStore);
