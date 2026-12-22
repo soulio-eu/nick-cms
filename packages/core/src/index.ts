@@ -17,6 +17,8 @@ export {
 } from './errors.js';
 export { createNick } from './nick.js';
 export type { Nick, NickOptions, StoreSource } from './nick.js';
+export { isRole, roles } from './role.js';
+export type { Role } from './role.js';
 export type {
   DocumentPosition,
   DocumentRecords,
