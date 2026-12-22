@@ -11,7 +11,7 @@ import {
   DocumentValidationError,
   InvalidCursorError,
 } from './errors.js';
-import { createMemoryStore } from './memory-store.test-support.js';
+import { createMemoryStore } from './testing/index.js';
 import type { Store } from './store.js';
 
 const testimonials = defineCollection({

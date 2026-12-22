@@ -4,7 +4,7 @@ import { z } from 'zod';
 import { defineCollection } from './collection.js';
 import type { Collection } from './collection.js';
 import type { DocumentRepository } from './document-repository.js';
-import { createMemoryStore } from './memory-store.test-support.js';
+import { createMemoryStore } from './testing/index.js';
 import { createNick } from './nick.js';
 import type { Nick } from './nick.js';
 import type { Store } from './store.js';

@@ -33,7 +33,7 @@ Table prefix and migration sharing: [ADR 0008](adr/0008-share-the-consumers-data
 
 ## Adapters
 
-SQL adapters share one SQL layer ([ADR 0009](adr/0009-sql-adapters-on-a-minimal-driver.md)). Every adapter runs `describeStoreContract` from `@nick-cms/core/testing` in its tests ([ADR 0016](adr/0016-adapters-store-records.md)).
+SQL adapters share one SQL layer ([ADR 0009](adr/0009-sql-adapters-on-a-minimal-driver.md)). Every adapter runs `describeStoreContract` from `@nick-cms/core/testing` in its tests ([ADR 0016](adr/0016-adapters-store-records.md)). `@nick-cms/core/testing` also exports `createMemoryStore`, an in-memory `Store` for tests.
 
 - **D1** (`@nick-cms/d1`).
 - **Node SQLite** ([out of v1 scope](../README.md#scope-of-v1)): over `better-sqlite3` or libSQL.
